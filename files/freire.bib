@@ -1252,3 +1252,17 @@ This work was supported by NSF awards IIS-2106888 and OAC-2411221, and the DARPA
 	author = {Wang, Haonan and Liu, Jiaxiang and Liu, Yurong and Wijaya, Austin Senna and Zhou, Tianle and Wu, Eden and Chen, Yijia and You, Wanting and Vir, Reya and Veizaga, Daniela Pinto and Fan, Grace and Zhang, Yusen and Freire, Juliana and Wu, Eugene},
 	year = {2026},
 }
+
+
+@article{pimentel_conception_2026,
+	title = {The {Conception} and {Evolution} of {noWorkflow}},
+	volume = {145},
+	url = {https://doi.org/10.1016/j.is.2026.102830},
+	doi = {10.1016/j.is.2026.102830},
+	abstract = {Provenance, the history of how data and results were produced, is essential for understanding, reproducing, and auditing scientific experiments. Workflow management systems capture provenance naturally, but many scientists implement their experiments as scripts, trading provenance benefits for flexibility. Scripts blur the boundary between activities and data, have control flow and cycles that obscure data dependencies, and run in uncontrolled environments. Annotation-based approaches demand user effort and become stale as code evolves, while automatic capture may introduce false positives or negatives. We present noWorkflow 2, a tool supporting the entire provenance lifecycle of Python scripts (collection, management, and analysis) without changes to user code. noWorkflow transparently captures fine- and coarse-grained provenance with configurable depth, links execution and deployment provenance to the script definitions, and records the history of trials with restore capabilities. It also records the external programs a script invokes, such as R scripts and binaries, exposing changes in non-Python code. Captured provenance is exposed through command-line and web interfaces, SQL, Prolog, and pattern-matching queries, and visualizations. We evaluate noWorkflow 2 in three ways. First, we translate the First Provenance Challenge questions to scripts and show that it answers six of the eight we adapted, the other two requiring annotations on individual files and outputs. Second, we show that it requires less user effort than MLflow and manual PROV instrumentation. Third, we measure execution-time and storage overhead on real-world Python scripts, showing that it is acceptable in most cases and that tuning depth and granularity of capture reduces it further.},
+	journal = {Information Systems},
+	author = {Pimentel, João Felipe and Paiva, Arthur and Lopez, João Pedro and Jandre, Eduardo and Marzo, Ruslan and Gonçalves, Bruno and Lobo, Matheus and Coutinho, Felipe and Freire, Juliana and Murta, Leonardo and Braganholo, Vanessa},
+	month = dec,
+	year = {2026},
+	pages = {102830},
+}

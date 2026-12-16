@@ -30,7 +30,7 @@ author:
   location         : "New York"
   employer         : "New York University"
   uri              : # URL
-  email            : "juliana.freire@nyu.edu"
+  email            :
 
   # Academic websites
   academia         : # URL
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : "https://www.linkedin.com/in/juliana-freire-a585b6"           # Username
+  linkedin         : "juliana-freire-a585b6/"           # Username
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username

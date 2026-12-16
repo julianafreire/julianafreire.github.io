@@ -1,16 +1,359 @@
 ---
-layout: archive
-title: "Talks and presentations"
+layout: single
+title: "Talks and Presentations"
 permalink: /talks/
 author_profile: true
 ---
 
-{% if site.talkmap_link == true %}
+<div class="research-intro">
+  <p>I regularly speak on semantic data systems, AI-assisted data harmonization and discovery, human-AI collaboration, urban analytics, and provenance and computational reproducibility—at international conferences, university colloquia, government and industry forums, and STEM outreach events.</p>
+</div>
 
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
+<ul class="research-nav">
+  <li><a href="#keynotes-and-distinguished-lectures">Keynotes &amp; Distinguished Lectures</a></li>
+  <li><a href="#selected-invited-talks">Selected Invited Talks</a></li>
+  <li><a href="#selected-tutorials">Tutorials</a></li>
+  <li><a href="#selected-panels">Panels</a></li>
+</ul>
 
-{% endif %}
+<h2 id="keynotes-and-distinguished-lectures">Keynotes and Distinguished Lectures</h2>
 
-{% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
-{% endfor %}
+<ul class="talk-list">
+  <li class="talk-list__item">
+    <h3>Fazendo os dados falarem a mesma língua: IA e harmonização de dados nas ciências da vida <em>(Making Data Speak the Same Language: AI and Data Harmonization in the Life Sciences)</em></h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · 1st Brazilian Scientific Diaspora Conference, Weill Cornell Medicine, New York, NY · 2026</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Semantic Data Systems: From Data Management to Data Understanding</h3>
+    <p class="talk-list__meta"><strong>VLDB Women in Database Research Award Talk</strong> · <a href="https://vldb.org/2026/">VLDB 2026</a> · August 2026 · <a href="https://www.vldb.org/awards_women_in_DB.html">Award</a> · <a href="https://doi.org/10.14778/3827998.3838712">Invited Paper</a></p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Semantic Data Systems: From Data Understanding to Agentic Workflows</h3>
+    <p class="talk-list__meta"><strong>Workshop Keynote</strong> · DashSys Workshop at <a href="https://vldb.org/2026/">VLDB 2026</a> · August 2026</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Hammers for Biomedical Nails: From Matching to Meaning in Data Harmonization</h3>
+    <p class="talk-list__meta"><strong>Workshop Keynote</strong> · BioDMS Workshop at <a href="https://vldb.org/2026/">VLDB 2026</a> · August 2026</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Beyond Automation: The Future of AutoML is Human and Data Centered</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · International Conference on Automated Machine Learning (AutoML), New York, NY · September 8, 2025</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Bridging Disciplines in Data Management Research to Solve Complex Data Problems</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · Very Large Data Bases Conference (VLDB), London, UK · September 3, 2025 · <a href="https://dl.acm.org/doi/10.14778/3750601.3760523">Invited Paper</a></p>
+  </li>
+  <li class="talk-list__item">
+    <h3>How LLMs Are Revolutionizing Computer Science Research</h3>
+    <p class="talk-list__meta"><strong>Distinguished Lecture</strong> · IPN Colloquium, ICT Research Platform Netherlands (IPN) · June 19, 2025</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Dataset Search for Data Discovery, Augmentation and Explanation</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · International Symposium on String Processing and Information Retrieval (SPIRE), Puerto Vallarta, Mexico · September 23, 2024</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Empowering Users with AI: The Role of AutoML and Data Discovery in Data-Driven Exploration</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · ACM SIGMOD Workshop on Data Management for End-to-End Machine Learning (DEEM), Santiago, Chile · June 9, 2024</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Embracing Computational Reproducibility: Challenges, Solutions, and Cultivating Trust in Data-Driven Science</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · ACM Conference on Reproducibility and Replicability (ACM REP), UC Santa Cruz, Santa Cruz, CA · June 27, 2023</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Dataset Search for Data Discovery, Augmentation, and Explanation</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · EDBT/ICDT Joint Conference, Ioannina, Greece · March 29, 2023</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Usability and Trust for Data-Driven Models</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · International Conference on AI-ML Systems, Bangalore, India · October 21, 2021</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Usability, Interactivity, and Trust for Data-Intensive Computations</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · ACM Symposium on Cloud Computing (SoCC) · October 21, 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Accessibility, Transparency, and Trust in Data-Intensive Computations</h3>
+    <p class="talk-list__meta"><strong>Aula Inaugural</strong> · Instituto de Computação, Universidade Federal Fluminense, Brazil · October 1, 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Usability, Transparency, and Trust for Data-Intensive Computations</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · Joint Eurographics and EuroVis Conference, Norrköping, Sweden · May 29, 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Accessibility, Transparency, and Trust in Data-Intensive Computations</h3>
+    <p class="talk-list__meta"><strong>NSF CISE Distinguished Lecture</strong> · National Science Foundation · January 28, 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Democratizing Urban Data Exploration</h3>
+    <p class="talk-list__meta"><strong>Distinguished Speaker Series</strong> · Center for Data and Computing (CDAC), University of Chicago · December 6, 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Democratizing Urban Data Exploration</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · National Database Conference of China (NDBC) · October 11, 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Accessibility, Transparency, and Trust in Data-Driven Exploration</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · ACM SIGMOD Workshop on Human-In-the-Loop Data Analytics (HILDA), Amsterdam, Netherlands · July 5, 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Democratizing Urban Data Exploration</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · LIPADE Open Day, Université Paris Descartes, Paris, France · June 17, 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Accessibility, Transparency, and Trust in Data-Driven Exploration</h3>
+    <p class="talk-list__meta"><strong>Keynote</strong> · IEEE International Conference on Data Engineering (ICDE), Macau · April 2019</p>
+  </li>
+</ul>
+
+<details class="talk-archive">
+  <summary>Earlier Keynotes and Distinguished Lectures (2006–2017)</summary>
+  <ul>
+    <li><strong>Towards Democratizing Urban Data Exploration</strong> — Keynote, ACM SIGMOD ExploreDB Workshop, Chicago, IL, May 19, 2017.</li>
+    <li><strong>Democratizing Urban Data Analysis</strong> — Keynote, Computing in the 21st Century Conference, Seoul, Korea, November 3, 2016.</li>
+    <li><strong>Democratizing Urban Data Analysis</strong> — Keynote, IEEE International Conference on Data Science and Advanced Analytics (DSAA), Alberta, Canada, October 18, 2016.</li>
+    <li><strong>Exploring Big and Polygamous Urban Data</strong> — Keynote, Alberto Mendelzon International Workshop on Foundations of Data Management (AMW), Panama City, Panama, June 10, 2016.</li>
+    <li><strong>Provenance for Computational Reproducibility and Beyond</strong> — Keynote, International Symposium on Experimental Algorithms (SEA), St. Petersburg, Russia, June 5, 2016.</li>
+    <li><strong>Exploring Big Urban Data</strong> — Data Science Initiative Distinguished Lecture, Brown University, Providence, RI, April 28, 2016.</li>
+    <li><strong>Exploring Big Urban Data</strong> — Keynote, WWW BigData Innovators Gathering, Montreal, Canada, April 12, 2016.</li>
+    <li><strong>Exploring Big Urban Data</strong> — LIG Distinguished Seminar, CNRS, Grenoble, France, March 5, 2015.</li>
+    <li><strong>Exploring Big Urban Data</strong> — Keynote, AAAI Workshop on AI for Cities, Austin, TX, January 15, 2015.</li>
+    <li><strong>Provenance and Data Exploration</strong> — Keynote, IEEE VIS Workshop on Provenance for Sensemaking, Paris, France, November 10, 2014.</li>
+    <li><strong>Exploring Big Urban Data</strong> — Keynote, Brazilian Symposium on Databases (SBBD), Curitiba, Brazil, October 9, 2014.</li>
+    <li><strong>Exploring Big Urban Data</strong> — Keynote, IKDD Conference on Data Sciences (CoDS), Delhi, India, March 21–23, 2014.</li>
+    <li><strong>Exploring Big Urban Data</strong> — Keynote, DIMACS/CCICADA Workshop on Big Data Integration, Rutgers University, NJ, June 20–21, 2013.</li>
+    <li><strong>Exploring Big and Not So Big Data</strong> — Distinguished Lecture Series, Department of Computer Science, University of Toronto, Canada, December 4, 2012.</li>
+    <li><strong>Exploring Big and Not So Big Data: Opportunities and Challenges</strong> — Distinguished Seminar Series, Mechanical &amp; Industrial Engineering, University of Toronto, Canada, October 26, 2012.</li>
+    <li><strong>Provenance-Rich Science</strong> — Keynote, DB/IR Day, AT&amp;T Shannon Labs, Florham Park, NJ, October 22, 2010.</li>
+    <li><strong>Provenance Management for Data Exploration</strong> — Keynote, International Conference on Data Integration in the Life Sciences (DILS), Sweden, August 2010.</li>
+    <li><strong>Provenance Management: Challenges and Opportunities</strong> — Keynote, GI-Fachtagung Datenbanksysteme für Business, Technologie und Web (BTW), Münster, Germany, March 4, 2009.</li>
+    <li><strong>VisTrails: Using Provenance to Streamline Data Exploration</strong> — Keynote, e-Science Workshop, João Pessoa, Brazil, October 18, 2007.</li>
+    <li><strong>Managing Rapidly Evolving Workflows</strong> — Keynote, International Provenance and Annotation Workshop (IPAW), Chicago, IL, May 3–5, 2006.</li>
+  </ul>
+</details>
+
+<h2 id="selected-invited-talks">Selected Invited Talks and Seminars</h2>
+
+<ul class="talk-list">
+  <li class="talk-list__item">
+    <h3>Streamlining Science, Streamlining Verification: Can We Trust an AI Agent That Explains Biology?</h3>
+    <p class="talk-list__meta">Invited Talk · <a href="https://cns-iu.github.io/workshops/2026-24hr/">24-Hour Human Physiology Event</a> · 2026</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Artificial Intelligence in Education and Culture: Strategies for Thinking Futures</h3>
+    <p class="talk-list__meta">Invited Speaker &amp; Panelist · 3rd International Seminar on AI, <a href="https://www.fundacaoitau.org.br/noticias/educacao/3-seminario-internacional-de-ia-debate-possibilidades-e-promove-reflexoes-sobre-futuros">Fundação Itaú</a> · 2026</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Provenance Management: From Reproducibility to Trust</h3>
+    <p class="talk-list__meta">Invited Talk · University of Waterloo, Canada · March 26, 2025</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Computational Reproducibility: Challenges, Solutions, and Cultivating Trust in Data-Driven Science</h3>
+    <p class="talk-list__meta">Invited Talk · University of Chicago Computational Reproducibility Webinar · March 13, 2025</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Discovering and Integrating Heterogeneous Datasets: Addressing the Hidden Bottlenecks in Data Science Pipelines</h3>
+    <p class="talk-list__meta">Invited Talk · Universidade Federal do Ceará, Brazil · March 12, 2025</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Data and Computer Science in Action: My Journey in Tech Solving Real Problems</h3>
+    <p class="talk-list__meta">Invited Talk · Stuyvesant High School Girls Who Code Club, New York, NY · January 8, 2025</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Dataset Search for Data Discovery, Augmentation, and Explanation</h3>
+    <p class="talk-list__meta">Invited Talk · TU Berlin, Germany · November 14, 2024</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Dataset Search for Data Discovery, Augmentation, and Explanation</h3>
+    <p class="talk-list__meta">Invited Talk · TU Delft, Netherlands · November 12, 2024</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Using Data and Computing to Address Real Problems</h3>
+    <p class="talk-list__meta">Invited Talk · Oliver Scholars Girl Powered Workshop, New York, NY · October 26, 2024</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Empowering Users with AI: The Role of AutoML and Data Discovery in Data-Driven Exploration</h3>
+    <p class="talk-list__meta">Invited Talk · Institut DATAIA, Université Paris-Saclay, France · October 7, 2024</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Dataset Search for Data Discovery, Augmentation, and Explanation</h3>
+    <p class="talk-list__meta">Invited Talk · Université Paris Cité, France · October 3, 2024</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Dataset Search for Data Discovery, Augmentation, and Explanation</h3>
+    <p class="talk-list__meta">Invited Talk · <a href="https://cirss.ischool.illinois.edu/cirss-speaker-series-spring-2024">CIRSS Speaker Series on Trustworthy Computational Science</a>, University of Illinois Urbana-Champaign · March 29, 2024</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Dataset Search for Data Discovery, Augmentation, and Explanation</h3>
+    <p class="talk-list__meta">Invited Talk · Institute for Systems Genetics Nano Seminar, NYU School of Medicine · March 7, 2024</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Dataset Search for Data Discovery, Augmentation, and Explanation</h3>
+    <p class="talk-list__meta">Invited Talk · Data Science Lab, University of Washington, Seattle, WA · March 6, 2023</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Provenance and Trust for Computational Workflows</h3>
+    <p class="talk-list__meta">FONDA Lecture Series · Humboldt-Universität zu Berlin, Germany · June 8, 2021</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Usability, Interactivity, and Trust for Data-Intensive Computations</h3>
+    <p class="talk-list__meta">Women in Science Seminar Series · Department of Informatics, King's College London, UK · November 25, 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Usability, Interactivity, and Trust for Data-Intensive Computations</h3>
+    <p class="talk-list__meta">Data Systems and Foundations Seminar · University of California, Berkeley · November 2, 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Reproducibility in Data Science</h3>
+    <p class="talk-list__meta">Invited Talk · Data Council Conference, New York, NY · November 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Democratizing Urban Data Exploration</h3>
+    <p class="talk-list__meta">Computer Science Colloquium Series · Harvard University, Cambridge, MA · September 26, 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Democratizing Urban Data Exploration</h3>
+    <p class="talk-list__meta">Invited Talk · Women in Data Science Conference, IT University of Copenhagen, Denmark · April 16, 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Urban Computing</h3>
+    <p class="talk-list__meta">Invited Talk · INRIA Saclay, France · March 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Towards Accessibility, Transparency, and Trust in Data-Driven Exploration</h3>
+    <p class="talk-list__meta">Invited Talk · JASON Fall Meeting, MITRE, McLean, VA · November 2018</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Computational Reproducibility</h3>
+    <p class="talk-list__meta">Data Abuse Prevention (DAP) Workshop · DARPA Information Science and Technology (ISAT), Arlington, VA · August 2, 2018</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Building a Data Science Environment: A View from the Trenches</h3>
+    <p class="talk-list__meta">Invited Talk · Canadian Data Science Workshop, Toronto, Canada · May 2018</p>
+  </li>
+</ul>
+
+<details class="talk-archive">
+  <summary>Earlier Selected Invited Talks (1999–2017)</summary>
+  <ul>
+    <li><strong>ReproZip and ReproServer</strong> — ACM Workshop on Reproducibility in Publications, New York, NY, December 7–8, 2017.</li>
+    <li><strong>Visualization and Reproducibility</strong> — Scientific Visualization Conference, Flatiron Institute, New York, NY, October 27, 2017.</li>
+    <li><strong>Democratizing Urban Data Exploration</strong> — Computer Science Colloquium, Cornell University, Ithaca, NY, September 28, 2017.</li>
+    <li><strong>Big (Urban) Data Analytics</strong> — 1st ACM Europe Summer School, Athens, Greece, July 13–19, 2017.</li>
+    <li><strong>Democratizing Reproducibility</strong> — Moore-Sloan Data Science Summit, New York University, October 26, 2016.</li>
+    <li><strong>Provenance for Computational Reproducibility and Beyond</strong> — RDI2 Workshop on Reproducibility in Experimental and Computational Science Research, Rutgers University, October 10, 2016.</li>
+    <li><strong>Large-Scale Information Integration</strong> — Urban Analytics Workshop, The Alan Turing Institute, London, UK, July 7–8, 2016.</li>
+    <li><strong>Reproducibility Made Easy</strong> — EuroVis Workshop on Reproducibility, Verification, and Validation in Visualization, Cagliari, Italy, May 25–26, 2015.</li>
+    <li><strong>Exploring Big Urban Data</strong> — Campus Visualization Partnership (CVP), University of Maryland, May 1, 2015.</li>
+    <li><strong>Reproducibility Made Easy</strong> — Workshop on Algorithmic Transparency in the Media, New York, NY, March 27, 2015.</li>
+    <li><strong>Managing and Re-Using Provenance as a Critical Capability for Data Scientists</strong> — AAAS Annual Meeting, San Jose, CA, February 15, 2015.</li>
+    <li><strong>Principles of Working with Big Data</strong> — National Academies, Washington, D.C., April 11, 2014.</li>
+    <li><strong>Exploring Big and Not So Big Data: Opportunities and Challenges</strong> — Los Alamos National Laboratory, NM, June 10, 2013.</li>
+    <li><strong>VisTrails: Using Provenance to Streamline Data Exploration and Visualization</strong> — Brookhaven National Laboratory, NY, March 11, 2013.</li>
+    <li><strong>Making Computations and Publications Reproducible with VisTrails</strong> — ICERM Reproducibility in Computational and Experimental Mathematics, Brown University, Providence, RI, December 13, 2012.</li>
+    <li><strong>Managing Provenance for Reproducibility and Beyond</strong> — Google, Mountain View, CA, November 16, 2012.</li>
+    <li><strong>Publishing Reproducible Results with VisTrails</strong> (with Cláudio Silva) — SIAM Mini-Symposium on Reproducible Research, Las Vegas, NV, March 4, 2011.</li>
+    <li><strong>Provenance for Reproducibility and Beyond</strong> — IBM T.J. Watson Research Center, Hawthorne, NY, February 15, 2011.</li>
+    <li><strong>Provenance Analytics: Exploring Science Trails</strong> — SciFoo, The Googleplex, Mountain View, CA, August 5, 2007.</li>
+    <li><strong>Discovering and Organizing Hidden-Web Sources</strong> — Microsoft Search Labs, Mountain View, CA, August 6, 2007.</li>
+    <li><strong>VisTrails: Using Provenance to Support Data Exploration through Workflows</strong> — IBM Almaden Research Center, San Jose, CA, August 3, 2007.</li>
+    <li><strong>Managing Provenance for Exploratory Tasks</strong> — Institute for Systems Biology, Seattle, WA, March 6, 2007.</li>
+    <li><strong>Uncovering the Hidden-Web</strong> — Yahoo Research, Sunnyvale, CA, September 2005.</li>
+    <li><strong>A Career in a Research Lab</strong> — CRA-W Distinguished Speakers Series, University of California, Irvine, January 2001.</li>
+    <li><strong>From XML Schema to Relations: A Cost-Based Approach to XML Storage</strong> — Dagstuhl Seminar on Foundations for Semi-Structured Data, Germany, September 2001 (and AT&amp;T Research, UMass Amherst, UC Santa Barbara, Rutgers, Univ. of Pittsburgh, Michigan State Univ., 2001–2002).</li>
+    <li><strong>Integrating and Querying Dynamic Web Content</strong> — Dagstuhl Seminar on Foundations for Data Integration, Germany, June 1999 (and University of Maryland, College Park, April 2000).</li>
+  </ul>
+</details>
+
+<h2 id="selected-tutorials">Selected Tutorials</h2>
+
+<ul class="talk-list">
+  <li class="talk-list__item">
+    <h3>Interoperability in Healthcare: A Primer and New Frontiers</h3>
+    <p class="talk-list__meta">With Andra Ionescu, Paris Carbone, Sebastiaan Meijer, Christos Koutras, Katja Hose, and Jayanth Raghothama · <a href="https://vldb.org/2026/">VLDB 2026</a> · August 2026 · <a href="https://doi.org/10.14778/3827998.3828149">Paper</a></p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Computational Reproducibility: State-of-the-Art, Challenges, and Database Research Opportunities</h3>
+    <p class="talk-list__meta">With Philippe Bonnet and Dennis Shasha · ACM SIGMOD International Conference on Management of Data, Scottsdale, AZ · May 2012</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Provenance-Enabled Data Exploration and Visualization with VisTrails</h3>
+    <p class="talk-list__meta">With Cláudio Silva, Emanuele Santos, and Erik Anderson · SIBGRAPI Conference on Graphics, Patterns and Images, Gramado, Brazil · August 2010</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Provenance-Enabled Data Exploration and Visualization</h3>
+    <p class="talk-list__meta">With Cláudio Silva, Emanuele Santos, David Koop, and Erik Anderson · IEEE Visualization Conference, Atlantic City, NJ · October 2009</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Provenance-Enabled Data Exploration and Visualization with VisTrails</h3>
+    <p class="talk-list__meta">With Emanuele Santos and Cláudio Silva · U.S. Department of Energy SciDAC Conference, San Diego, CA · June 2009</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Streamlining Data Exploration and Visualization through Scientific Workflows and Provenance</h3>
+    <p class="talk-list__meta">With Emanuele Santos and Cláudio Silva · IEEE International Conference on e-Science, Indianapolis, IN · December 2008</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Provenance and Scientific Workflows: Challenges and Opportunities</h3>
+    <p class="talk-list__meta">With Susan Davidson · ACM SIGMOD International Conference on Management of Data, Vancouver, Canada · June 2008</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>XML and Data Management</h3>
+    <p class="talk-list__meta">With Michael Benedikt, Mary Fernández, and Arnaud Sahuguet · World Wide Web Conference (WWW), Honolulu, HI, May 2002; Extreme Markup Languages, Montreal, Canada, August 2002</p>
+  </li>
+</ul>
+
+<h2 id="selected-panels">Selected Panels</h2>
+
+<ul class="talk-list">
+  <li class="talk-list__item">
+    <h3>Winds from Seattle: Database Research Directions</h3>
+    <p class="talk-list__meta">VLDB Conference, Tokyo, Japan · 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>The Next 5 Years: What Opportunities Should the Database Community Seize to Maximize its Impact?</h3>
+    <p class="talk-list__meta">ACM SIGMOD International Conference on Management of Data, Portland, OR · 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Detecting, Combating, and Identifying Dis- and Mis-information</h3>
+    <p class="talk-list__meta">AAAS Annual Meeting, Seattle, WA · 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>ML for CI and CI for ML</h3>
+    <p class="talk-list__meta">NSF CSSI PI Meeting · 2020</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Exploring Reproducibility in Vis: Expanding on the National Academies' Report on Reproducibility and Replicability in Science</h3>
+    <p class="talk-list__meta">IEEE VIS · 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Is There a Data Science and Engineering Brain Drain? If So, How Can We Rebalance Them?</h3>
+    <p class="talk-list__meta">IEEE International Conference on Data Engineering (ICDE) · 2019</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Advice from Early PhD to Early Career</h3>
+    <p class="talk-list__meta">New Researcher Symposium, ACM SIGMOD · 2018</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Future Talent 2040</h3>
+    <p class="talk-list__meta">Microsoft Research Asia Faculty Summit · 2016</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Big Data Quality — Whose Problem Is It?</h3>
+    <p class="talk-list__meta">IEEE International Conference on Data Engineering (ICDE) · 2016</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Should We All Be Teaching "Intro to Data Science" Instead of "Intro to Databases"?</h3>
+    <p class="talk-list__meta">ACM SIGMOD International Conference on Management of Data · 2014</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>German Science Foundation Panel on Big Data</h3>
+    <p class="talk-list__meta">German Center for Research and Innovation, United Nations, New York, NY · June 27, 2013</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Reproducible Visualization Research: How Do We Get There?</h3>
+    <p class="talk-list__meta">IEEE VisWeek · 2012</p>
+  </li>
+  <li class="talk-list__item">
+    <h3>Maximizing Impact</h3>
+    <p class="talk-list__meta">VLDB Conference · 2011</p>
+  </li>
+</ul>
