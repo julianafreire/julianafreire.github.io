@@ -20,13 +20,6 @@
   @include breakpoint($large) {
     @include span(10 of 12 last);
     @include prefix(0.5 of 12);
-    @include suffix(2 of 12);
-  }
-
-  &.wide {
-    @include breakpoint($large) {
-      padding-right: 0;
-    }
   }
 
   .page__inner-wrap {
@@ -63,7 +56,7 @@
 
   .publications-intro,
   .research-intro {
-    max-width: 52em;
+    max-width: none;
   }
 
   .research-nav {
@@ -296,8 +289,7 @@
 
   /* Homepage bio, research themes, and parallel papers + news layout */
   .home-bio {
-    max-width: 58em;
-    margin-bottom: 1.5rem;
+    margin-bottom: 1.65rem;
     line-height: 1.6;
 
     p {
@@ -347,34 +339,44 @@
   }
 
   .home-themes {
-    margin-bottom: 1.85rem;
+    margin-bottom: 2rem;
   }
 
   .home-themes__grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-    gap: 0.65rem;
+    grid-template-columns: 1fr;
+    gap: 0.95rem;
+
+    @include breakpoint($small) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    @include breakpoint($large) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
   }
 
   .theme-card {
     display: flex;
     flex-direction: column;
-    gap: 0.35rem;
-    padding: 0.65rem 0.8rem;
+    gap: 0.55rem;
+    min-height: 6.5rem;
+    padding: 0.95rem 1.1rem;
     border: 1px solid var(--global-border-color);
-    border-radius: 6px;
+    border-radius: 8px;
     background: var(--global-bg-color);
     cursor: pointer;
+    box-sizing: border-box;
     transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
 
     &:hover {
       border-color: var(--global-link-color);
-      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
     }
 
     &.is-active {
       border-color: var(--global-base-color);
-      box-shadow: 0 0 0 1px var(--global-base-color);
+      box-shadow: 0 0 0 1.5px var(--global-base-color);
     }
   }
 
@@ -382,25 +384,34 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 0.4rem;
+    gap: 0.5rem;
   }
 
   .theme-card__link {
-    font-size: 0.78em;
+    display: inline-flex;
+    align-items: center;
+    padding: 0.14rem 0.46rem;
+    font-size: 0.7em;
+    font-weight: 500;
+    line-height: 1.25;
     color: var(--global-text-color-light);
+    border: 1px solid var(--global-border-color);
+    border-radius: 4px;
     text-decoration: none;
     white-space: nowrap;
+    flex-shrink: 0;
 
     &:hover {
       color: var(--global-link-color);
-      text-decoration: underline;
+      border-color: var(--global-link-color);
+      text-decoration: none;
     }
   }
 
   .theme-card__summary {
     margin: 0;
-    font-size: 0.83em;
-    line-height: 1.4;
+    font-size: 0.88em;
+    line-height: 1.48;
     color: var(--global-text-color);
   }
 

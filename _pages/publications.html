@@ -27,7 +27,7 @@ author_profile: true
 <h2>Selected Recent Publications (2023–present)</h2>
 
 <div class="pub-filter-bar" role="toolbar" aria-label="Filter publications by research theme">
-  <span class="pub-filter-label">Filter by theme:</span>
+  <span class="pub-filter-label">Click a theme to filter:</span>
   <button type="button" class="theme-pill is-active" data-pub-filter="all">All</button>
   {% for theme in site.data.research_themes %}
     <button type="button" class="theme-pill" data-pub-filter="{{ theme.id }}" data-theme="{{ theme.id }}">{{ theme.tag }}</button>

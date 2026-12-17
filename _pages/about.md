@@ -1,7 +1,6 @@
 ---
 permalink: /
 author_profile: true
-classes: wide
 redirect_from:
   - /about/
   - /about.html
@@ -17,17 +16,13 @@ redirect_from:
 <section class="home-themes" aria-labelledby="research-themes-heading">
   <div class="home-section-header">
     <h2 id="research-themes-heading">Research Themes</h2>
-    <div class="home-section-meta">
-      <span>Click a theme to filter recent papers</span>
-      <a href="{{ base_path }}/research/">Project overviews &rarr;</a>
-    </div>
   </div>
   <div class="home-themes__grid">
     {% for theme in site.data.research_themes %}
     <div class="theme-card" role="button" tabindex="0" data-filter-theme="{{ theme.id }}" aria-pressed="false">
       <div class="theme-card__top">
         <span class="theme-pill" data-theme="{{ theme.id }}">{{ theme.tag }}</span>
-        <a class="theme-card__link" href="{{ base_path }}{{ theme.url }}" title="Read more about {{ theme.tag }}">Overview &rarr;</a>
+        <a class="theme-card__link" href="{{ base_path }}{{ theme.url }}" title="Read more about {{ theme.tag }}">Overview</a>
       </div>
       <p class="theme-card__summary">{{ theme.summary }}</p>
     </div>
