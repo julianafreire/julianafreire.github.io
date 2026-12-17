@@ -1,23 +1,20 @@
 ---
-layout: archive
+layout: single
 title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
-
-
 
 {% include base_path %}
 
 <div class="publications-intro">
   <p>My research develops methods and systems that enable a wide range of users to obtain trustworthy insights from data. It spans topics in data understanding, large-scale data analysis and integration, visualization, AI and machine learning, provenance management, and information discovery, addressing application areas including urban analytics, computational reproducibility, biomedical data harmonization, and AI for science.</p>
 
-  <p>I have  co-authored over 250 papers, including 12 award winners and a Test of Time Award.</p>
+  <p>I have co-authored over 250 papers, including 12 award winners and a Test of Time Award.</p>
 
   {% if site.author.googlescholar %}
-  <div class="wordwrap">You can  find my articles at: </div>
-{% endif %}
-
+  <div class="wordwrap">You can find my complete publication record at:</div>
+  {% endif %}
 
   <ul class="publication-links">
     {% if site.author.googlescholar %}
@@ -27,24 +24,86 @@ author_profile: true
   </ul>
 </div>
 
-<h2>Selected Recent Publications (2023-present)</h2>
+<h2>Selected Recent Publications (2023–present)</h2>
+
+<div class="pub-filter-bar" role="toolbar" aria-label="Filter publications by research theme">
+  <span class="pub-filter-label">Filter by theme:</span>
+  <button type="button" class="theme-pill is-active" data-pub-filter="all">All</button>
+  {% for theme in site.data.research_themes %}
+    <button type="button" class="theme-pill" data-pub-filter="{{ theme.id }}" data-theme="{{ theme.id }}">{{ theme.tag }}</button>
+  {% endfor %}
+</div>
 
 {% assign minimum_publication_year = 2023 %}
-<ul class="publication-list">
+<ul class="publication-list" id="publications-list">
   {% for post in site.publications reversed %}
     {% assign publication_year = post.date | date: "%Y" | plus: 0 %}
     {% if publication_year >= minimum_publication_year %}
-      <li class="publication-list__item">
-        <h3><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
-        <p class="publication-list__citation">{{ post.citation }}</p>
-        <p class="publication-list__links">
-          {% if post.paperurl %}<a href="{{ post.paperurl }}">Paper</a>{% endif %}
-          <a href="{{ base_path }}{{ post.url }}">Publication details</a>
-        </p>
+      <li class="publication-list__item publication-list__item--row" data-themes="{{ post.themes | join: ' ' }}">
+        {% if post.image %}
+          <a class="publication-list__thumb" href="{{ post.paperurl | default: post.url }}">
+            <img src="{{ base_path }}{{ post.image }}" alt="{{ post.title }}" loading="lazy">
+          </a>
+        {% endif %}
+        <div class="publication-list__body">
+          <h3><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></h3>
+          <p class="publication-list__citation">{{ post.citation }}</p>
+          <div class="publication-list__footer">
+            <span class="publication-list__links">
+              {% if post.paperurl %}<a href="{{ post.paperurl }}">[Paper]</a>{% endif %}
+              {% if post.githuburl %}<a href="{{ post.githuburl }}">[GitHub]</a>{% endif %}
+              {% if post.videourl %}<a href="{{ post.videourl }}">[Video]</a>{% endif %}
+              {% if post.demourl %}<a href="{{ post.demourl }}">[Demo]</a>{% endif %}
+              {% if post.docsurl %}<a href="{{ post.docsurl }}">[Docs]</a>{% endif %}
+              {% if post.eventurl %}<a href="{{ post.eventurl }}">[{{ post.eventlabel | default: "Program" }}]</a>{% endif %}
+              {% if post.awardurl %}<a href="{{ post.awardurl }}">[Award]</a>{% endif %}
+              <a href="{{ base_path }}{{ post.url }}">[Details]</a>
+            </span>
+            {% if post.themes %}
+              {% for tid in post.themes %}
+                {% assign t_obj = site.data.research_themes | where: "id", tid | first %}
+                {% if t_obj %}
+                  <button type="button" class="theme-pill theme-pill--sm" data-pub-filter="{{ t_obj.id }}" data-theme="{{ t_obj.id }}">{{ t_obj.tag }}</button>
+                {% endif %}
+              {% endfor %}
+            {% endif %}
+          </div>
+        </div>
       </li>
     {% endif %}
   {% endfor %}
 </ul>
 
+<script>
+(function () {
+  var current = 'all';
+  var buttons = document.querySelectorAll('[data-pub-filter]');
+  var items = document.querySelectorAll('#publications-list .publication-list__item');
 
+  function setFilter(themeId) {
+    if (themeId !== 'all' && current === themeId) {
+      current = 'all';
+    } else {
+      current = themeId;
+    }
+    buttons.forEach(function (btn) {
+      var val = btn.getAttribute('data-pub-filter');
+      btn.classList.toggle('is-active', val === current);
+    });
+    items.forEach(function (item) {
+      if (current === 'all') {
+        item.hidden = false;
+      } else {
+        var list = (item.getAttribute('data-themes') || '').split(/\s+/);
+        item.hidden = list.indexOf(current) === -1;
+      }
+    });
+  }
 
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      setFilter(btn.getAttribute('data-pub-filter'));
+    });
+  });
+})();
+</script>

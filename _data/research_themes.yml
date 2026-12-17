@@ -1,0 +1,24 @@
+- id: "harmonization"
+  tag: "Data Harmonization"
+  url: "/research/#data-integration-and-harmonization"
+  summary: "Hybrid AI, visual curation, and conversational agents for aligning heterogeneous schemas and biomedical datasets."
+
+- id: "discovery"
+  tag: "Data Discovery"
+  url: "/research/#data-understanding-discovery-and-augmentation"
+  summary: "Semantic type inference, automated dataset descriptions, and compact sketches for searching, joining, and augmenting data."
+
+- id: "provenance"
+  tag: "Provenance & AI Agents"
+  url: "/research/#provenance-reproducibility-and-trustworthy-pipelines"
+  summary: "Transparent provenance capture, computational reproducibility, and auditing multi-step agentic workflows."
+
+- id: "urban-vis"
+  tag: "Urban & Visual Analytics"
+  url: "/research/#urban-computing-and-spatio-temporal-analytics"
+  summary: "Open-source urban cyberinfrastructure, GPU spatial query engines, and scalable visual summaries for spatio-temporal data."
+
+- id: "conservation"
+  tag: "AI for Conservation"
+  url: "/research/#combating-online-wildlife-trafficking"
+  summary: "Human-AI data triage, multimodal species identification, and network analysis to disrupt online wildlife trafficking."

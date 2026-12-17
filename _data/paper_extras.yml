@@ -1,0 +1,186 @@
+# Persistent per-paper links, thumbnails, homepage featuring, and research theme tags
+# (keyed by BibTeX key in files/freire.bib).
+#
+# Re-exporting files/freire.bib from Zotero and running:
+#   python3 scripts/generate_publications.py
+# automatically merges these fields into _publications/*.md for BOTH the Homepage and /publications/.
+#
+# You can ALSO populate fields directly from Zotero / filesystem conventions without editing this file:
+#   1. Thumbnail: save an image named `images/papers/<bibtex_key>.png` (or .jpg / .webp).
+#   2. Zotero Tags: add theme IDs (`harmonization`, `discovery`, `provenance`, `urban-vis`, `conservation`),
+#      `featured` (to show in Recent Papers on the homepage), and `new` (to show a NEW badge).
+#   3. Zotero Extra field: add lines such as `github: https://...`, `video: https://...`, `demo: https://...`.
+
+pimentel_conception_2026:
+  featured: true
+  is_new: true
+  image: "/images/papers/noworkflow-2026.png"
+  githuburl: "https://github.com/gems-uff/noworkflow"
+  themes: ["provenance"]
+
+castelo_urbantrace_2026:
+  featured: true
+  is_new: true
+  short_venue: "IEEE VIS / IEEE TVCG"
+  image: "/images/papers/urbantrace-2026.png"
+  githuburl: "https://github.com/VIDA-NYU/urbanTrace"
+  eventurl: "https://ieeevis.org/year/2026/program/content/579c3a5a-21e4-47ea-9ea1-48bf3fbf5e99/"
+  eventlabel: "IEEE VIS"
+  themes: ["urban-vis", "discovery", "harmonization"]
+
+freire_semantic_2026:
+  featured: true
+  is_new: true
+  short_venue: "PVLDB (VLDB Women in Database Research Award Paper)"
+  image: "/images/papers/semantic-data-systems-2026.png"
+  awardurl: "https://www.vldb.org/awards_women_in_DB.html"
+  themes: ["discovery", "harmonization"]
+
+ionescu_interoperability_2026:
+  themes: ["harmonization"]
+
+fan_mosaicjoin_2026:
+  featured: true
+  is_new: true
+  short_venue: "PVLDB"
+  image: "/images/papers/mosaicjoin-2026.png"
+  githuburl: "https://github.com/VIDA-NYU/MosaicJoin"
+  themes: ["discovery"]
+
+wu_agenttrails_2026:
+  featured: true
+  is_new: true
+  short_venue: "VLDB DashSys Workshop"
+  image: "/images/papers/agenttrails-2026.png"
+  themes: ["provenance"]
+
+barbosa_hilts_2026:
+  featured: true
+  image: "/images/papers/hilts-2026.png"
+  githuburl: "https://github.com/VIDA-NYU/hilts"
+  themes: ["conservation"]
+
+wu_bdiviz_2026-1:
+  image: "/images/papers/bdiviz-2026.png"
+  githuburl: "https://github.com/VIDA-NYU/bdi-viz"
+  demourl: "https://bdiviz.users.hsrn.nyu.edu/dashboard/"
+  themes: ["harmonization", "urban-vis"]
+
+lopez_bdi-kit_2026-1:
+  image: "/images/papers/bdikit-2026.png"
+  githuburl: "https://github.com/VIDA-NYU/bdi-kit"
+  videourl: "https://www.youtube.com/watch?v=AP0bF7nbLeQ"
+  docsurl: "https://bdi-kit.readthedocs.io/"
+  themes: ["harmonization"]
+
+lopez_bdi-kit_2026:
+  featured: true
+  image: "/images/papers/bdikit-2026.png"
+  githuburl: "https://github.com/VIDA-NYU/bdi-kit"
+  videourl: "https://www.youtube.com/watch?v=AP0bF7nbLeQ"
+  docsurl: "https://bdi-kit.readthedocs.io/"
+  themes: ["harmonization"]
+
+zhang_autoddg_2026:
+  featured: true
+  short_venue: "ACM SIGMOD"
+  image: "/images/papers/autoddg-2026.png"
+  githuburl: "https://github.com/VIDA-NYU/AutoDDG"
+  themes: ["discovery"]
+
+sauro_fair_2026:
+  themes: ["provenance"]
+
+petrossian_scaling_2026:
+  themes: ["conservation"]
+
+chan_tivy_2026:
+  featured: true
+  short_venue: "IEEE TVCG"
+  image: "/images/papers/tivy-2026.png"
+  githuburl: "https://github.com/GromitC/TiVy"
+  themes: ["urban-vis"]
+
+silva_quantizing_2026:
+  themes: ["discovery"]
+
+wang_lakeqa_2026:
+  themes: ["discovery"]
+
+marini_data_2026:
+  githuburl: "https://github.com/VIDA-NYU/data-gatherer"
+  themes: ["discovery"]
+
+wu_bdiviz_2026:
+  featured: true
+  short_venue: "IEEE TVCG"
+  image: "/images/papers/bdiviz-2026.png"
+  githuburl: "https://github.com/VIDA-NYU/bdi-viz"
+  demourl: "https://bdiviz.users.hsrn.nyu.edu/dashboard/"
+  themes: ["harmonization", "urban-vis"]
+
+freire_bridging_2025:
+  themes: ["discovery", "harmonization", "provenance"]
+
+sharma_descriptive_2025:
+  themes: ["conservation"]
+
+fan_hierarchical_2025:
+  themes: ["discovery"]
+
+barbosa_cost-effective_2025:
+  githuburl: "https://github.com/VIDA-NYU/LTS"
+  themes: ["conservation"]
+
+chakraborty_prevalence_2025:
+  featured: true
+  image: "/images/research/wildlife-shark-listings.jpg"
+  themes: ["conservation"]
+
+liu_magneto_2025:
+  featured: true
+  short_venue: "PVLDB"
+  image: "/images/papers/magneto-2025.png"
+  githuburl: "https://github.com/VIDA-NYU/magneto-matcher"
+  themes: ["harmonization"]
+
+davis-stober_how_2025:
+  themes: ["provenance"]
+
+freire_large_2025:
+  themes: ["discovery", "harmonization"]
+
+freire_large_2025-1:
+  themes: ["discovery", "harmonization"]
+
+santos_interactive_2025:
+  image: "/images/research/harmonization-ecosystem.png"
+  githuburl: "https://github.com/VIDA-NYU/harmonia"
+  themes: ["harmonization"]
+
+veizaga_gene_2025:
+  themes: ["provenance", "harmonization"]
+
+marini_data_2025:
+  githuburl: "https://github.com/VIDA-NYU/data-gatherer"
+  themes: ["discovery"]
+
+freire_singularity_2024:
+  themes: ["provenance"]
+
+daliri_sampling_2024:
+  themes: ["discovery"]
+
+santos_efficiently_2024:
+  themes: ["discovery"]
+
+feuer_archetype_2024:
+  githuburl: "https://github.com/penfever/ArcheType"
+  themes: ["discovery"]
+
+liu_enhancing_2024:
+  themes: ["harmonization"]
+
+lourenco_bugdoc_2023:
+  githuburl: "https://github.com/VIDA-NYU/BugDoc"
+  themes: ["provenance"]

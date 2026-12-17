@@ -1,101 +1,169 @@
-# Academic Pages
-**Academic Pages is a GitHub Pages template for personal and professional portfolio-oriented websites.**
+# Juliana Freire's Academic Website (`julianafreire.github.io`)
 
-![Academic Pages template example](images/themes/homepage-light.png "Academic Pages template example")
-
-# Getting Started
-
-1. Register a GitHub account if you don't have one and confirm your e-mail (required!)
-1. Click the "Use this template" button in the top right.
-1. On the "New repository" page, enter your public repository name as "[your GitHub username].github.io", which will also be your website's URL.
-1. Edit site-wide configuration in `_config.yml` and double check that the `url` is the one that you just selected in the previous step and that `repository` reflects the correct path for your repository.
-1. Add your site content, upload any files (like PDFs, .zip files, etc.) to the `files/` directory. They will appear at https://[your GitHub username].github.io/files/example.pdf.
-1. Check status by going to the repository settings, in the "GitHub pages" section
-1. (Optional) Use the Jupyter notebooks or python scripts in the `markdown_generator` folder to generate markdown files for publications and talks from a TSV file.
-
-See more info at https://academicpages.github.io/
-
-### Additional Tutorials
-
-Additional tutorials for working with the Academic Pages template can be found at the following sites:
-- https://jayrobwilliams.com/posts/2020/06/academic-website/
-
-## Running locally
-
-When you are initially working on your website, it is very useful to be able to preview the changes locally before pushing them to GitHub. To work locally you will need to:
-
-1. Clone the repository and made updates as detailed above.
-
-### Using a different IDE
-1. Make sure you have ruby-dev, bundler, and nodejs installed
-    
-    On most Linux distribution and [Windows Subsystem Linux](https://learn.microsoft.com/en-us/windows/wsl/about) the command is:
-    ```bash
-    sudo apt install ruby-dev ruby-bundler nodejs
-    ```
-    If you see error `Unable to locate package ruby-bundler`, `Unable to locate package nodejs `, run the following:
-    ```bash
-    sudo apt update && sudo apt upgrade -y
-    ```
-    then try run `sudo apt install ruby-dev ruby-bundler nodejs` again.
-
-    On MacOS the commands are:
-    ```bash
-    brew install ruby
-    brew install node
-    gem install bundler
-    ```
-1. Run `bundle install` to install ruby dependencies. If you get errors, delete Gemfile.lock and try again.
-
-    If you see file permission error like `Fetching bundler-2.6.3.gem ERROR:  While executing gem (Gem::FilePermissionError) You don't have write permissions for the /var/lib/gems/3.2.0 directory.` or `Bundler::PermissionError: There was an error while trying to write to /usr/local/bin.`
-    Install Gems Locally (Recommended):
-    ```bash
-    bundle config set --local path 'vendor/bundle'
-    ```
-    then try run `bundle install` again. If succeeded, you should see a folder called `vendor` and `.bundle`.
-
-1. Run `jekyll serve -l -H localhost` to generate the HTML and serve it from `localhost:4000` the local server will automatically rebuild and refresh the pages on change to Markdown (*.md) and HTML files, while changes to the core template and configuration (i.e., `_config.yml`) will require stopping and restarting Jekyll.
-    You may also try `bundle exec jekyll serve -l -H localhost` to ensure jekyll to use specific dependencies on your own local machine.
-
-If you are running on Linux it may be necessary to install some additional dependencies prior to being able to run locally: `sudo apt install build-essential gcc make`
-
-## Using Docker
-
-Working from a different OS, or just want to avoid installing dependencies? You can use the provided `Dockerfile` to build a container that will run the site for you if you have [Docker](https://www.docker.com/) installed.
-
-You can build and execute the container by running the following command in the repository:
-
-```bash
-chmod -R 777 .
-docker compose up
-```
-
-You should now be able to access the website from `localhost:4000`.
-
-### Using the DevContainer in VS Code
-
-If you are using [Visual Studio Code](https://code.visualstudio.com/) you can use the [Dev Container](https://code.visualstudio.com/docs/devcontainers/containers) that comes with this Repository. Normally VS Code detects that a development container configuration is available and asks you if you want to use the container. If this doesn't happen you can manually start the container by **F1->DevContainer: Reopen in Container**. This restarts your VS Code in the container and automatically hosts your academic page locally on http://localhost:4000. All changes will be updated live to that page after a few seconds.
-
-# Maintenance
-
-Bug reports and feature requests to the template should be [submitted via GitHub](https://github.com/academicpages/academicpages.github.io/issues/new/choose). For questions concerning how to style the template, please feel free to start a [new discussion on GitHub](https://github.com/academicpages/academicpages.github.io/discussions).
-
-This repository was forked (then detached) by [Stuart Geiger](https://github.com/staeiou) from the [Minimal Mistakes Jekyll Theme](https://mmistakes.github.io/minimal-mistakes/), which is © 2016 Michael Rose and released under the MIT License (see LICENSE.md). It is currently being maintained by [Robert Zupko](https://github.com/rjzupkoii) and additional maintainers would be welcomed.
-
-## Bugfixes and enhancements
-
-If you have bugfixes and enhancements that you would like to submit as a pull request, you will need to [fork](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/fork-a-repo) this repository as opposed to using it as a template. This will also allow you to [synchronize your copy](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/syncing-a-fork) of template to your fork as well.
-
-Unfortunately, one logistical issue with a template theme like Academic Pages that makes it a little tricky to get bug fixes and updates to the core theme. If you use this template and customize it, you will probably get merge conflicts if you attempt to synchronize, although [rebasing](https://git-scm.com/docs/git-rebase) the changes from this template will work along with manually [cherry picking](https://git-scm.com/docs/git-cherry-pick) the relevant commits. If you are not comfortable with the Git command line, you can save your various `.yml` configuration files and Markdown files, delete the repository, and fork it again. 
+Source repository for [https://julianafreire.github.io](https://julianafreire.github.io), built with Jekyll (based on Academic Pages / Minimal Mistakes) and deployed automatically via GitHub Pages from the `master` branch.
 
 ---
-<div align="center">
-    
-![pages-build-deployment](https://github.com/academicpages/academicpages.github.io/actions/workflows/pages/pages-build-deployment/badge.svg)
-[![GitHub contributors](https://img.shields.io/github/contributors/academicpages/academicpages.github.io.svg)](https://github.com/academicpages/academicpages.github.io/graphs/contributors)
-[![GitHub release](https://img.shields.io/github/v/release/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/releases/latest)
-[![GitHub license](https://img.shields.io/github/license/academicpages/academicpages.github.io?color=blue)](https://github.com/academicpages/academicpages.github.io/blob/master/LICENSE)
 
-[![GitHub stars](https://img.shields.io/github/stars/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io)
-[![GitHub forks](https://img.shields.io/github/forks/academicpages/academicpages.github.io)](https://github.com/academicpages/academicpages.github.io/fork)
-</div>
+## 1. Repository Map
+
+| Path | Purpose |
+| :--- | :--- |
+| `_pages/about.md` | **Home (`/`)**: short bio, interactive Research Themes, parallel **Recent Papers** + scrollable **News** panels. |
+| `_pages/research.md` | **Research (`/research/`)**: project overviews, challenges, systems, paper/GitHub links, and figures (`images/research/`). |
+| `_pages/publications.html` | **Publications (`/publications/`)**: filterable list of recent papers (2023 to present) with thumbnails, links, and theme tags. |
+| `_pages/talks.html` | **Talks (`/talks/`)**: keynotes, distinguished lectures, invited talks, tutorials, and panels. |
+| `_data/research_themes.yml` | Defines the research themes shown on the homepage and used as interactive filter tags on papers. |
+| `files/freire.bib` | Master BibTeX file exported from Zotero. |
+| `_data/paper_extras.yml` | Persistent sidecar file (keyed by BibTeX key) for extra links (`githuburl`, `videourl`, `demourl`), thumbnails, `featured` flags, and theme tags. |
+| `images/papers/` | Paper thumbnail figures (auto-matched when named `<bibtex_key>.png`, `.jpg`, or `.webp`). |
+| `scripts/generate_publications.py` | Generates `_publications/*.md` by combining `files/freire.bib`, `images/papers/`, and `_data/paper_extras.yml`. |
+| `_publications/` | **Generated output** (do not edit files in `_publications/` by hand; they are recreated by `scripts/generate_publications.py`). |
+| `_config.yml` & `_data/navigation.yml` | Site settings, left-sidebar profile links, and top navigation bar links. |
+| `_sass/layout/_page.scss` | Custom styling for the homepage, research figures, publications list, theme pills, and talks list. |
+
+---
+
+## 2. How the Unified Publications Pipeline Works
+
+Both the **Homepage (`Recent Papers`)** and the **Publications page (`/publications/`)** are driven by a single pipeline so you never have to enter a paper in two places:
+
+```text
+files/freire.bib (from Zotero)  ─┐
+images/papers/<bibtex_key>.png  ─┼──► scripts/generate_publications.py ──► _publications/*.md
+_data/paper_extras.yml          ─┘                                              │
+                                                        ┌───────────────────────┴───────────────────────┐
+                                                        ▼                                               ▼
+                                            Homepage Recent Papers                         Publications Page (/publications/)
+                                         (papers with featured: true)                        (all papers from 2023 onward)
+```
+
+> **Important:** `scripts/generate_publications.py` deletes and regenerates all `.md` files inside `_publications/` on every run. Never hand-edit files in `_publications/`; put metadata in Zotero (`files/freire.bib`), `images/papers/`, or `_data/paper_extras.yml` instead.
+
+---
+
+## 3. Low-Overhead Workflow: Adding a New Paper
+
+You can add a new paper (including its thumbnail figure, theme tags, GitHub link, and video link) in **under one minute** using either Zotero directly or `_data/paper_extras.yml`.
+
+### Step 1: Add the Paper in Zotero and Export `files/freire.bib`
+
+1. Add the paper and attach its PDF in **Zotero** as usual.
+2. *(Optional, directly inside Zotero)* Add **Zotero Tags** for research themes and homepage visibility. Zotero exports these into `keywords = {...}` automatically:
+   - Theme tag IDs (defined in `_data/research_themes.yml`):
+     - `harmonization` (*Data Harmonization*)
+     - `discovery` (*Data Discovery*)
+     - `provenance` (*Provenance & AI Agents*)
+     - `urban-vis` (*Urban & Visual Analytics*)
+     - `conservation` (*AI for Conservation*)
+   - `featured`: includes the paper in the **Recent Papers** panel on the homepage.
+   - `new`: displays a `NEW` badge next to the venue on the homepage.
+3. *(Optional, directly inside Zotero)* Add extra links in Zotero's **Extra** field (one `key: url` per line). `generate_publications.py` parses these automatically and strips them out so they do not clutter the paper abstract:
+   ```text
+   github: https://github.com/VIDA-NYU/my-repo
+   video: https://www.youtube.com/watch?v=...
+   demo: https://...
+   docs: https://...
+   award: https://...
+   ```
+4. Export your Zotero collection as BibTeX to `files/freire.bib`.
+
+### Step 2: Save a Key Figure Thumbnail
+
+Take a screenshot of a representative figure from the paper (`Cmd + Shift + 4` on macOS) and save it in `images/papers/` named after the paper's BibTeX key:
+
+```text
+images/papers/<bibtex_key>.png
+```
+
+( `.jpg`, `.jpeg`, and `.webp` are also detected automatically.) For example, if the BibTeX entry starts with `@article{castelo_urbantrace_2026, ...}`, naming the image `images/papers/castelo_urbantrace_2026.png` attaches it automatically without editing any YAML file.
+
+### Step 3 (Alternative or Override): `_data/paper_extras.yml`
+
+If you prefer not to store links or tags in Zotero, or want to specify a shorter venue name (`short_venue`) for the homepage card, add an entry under the paper's BibTeX key in `_data/paper_extras.yml`. Because this file lives outside `files/freire.bib`, re-exporting from Zotero will never overwrite it:
+
+```yaml
+castelo_urbantrace_2026:
+  featured: true
+  is_new: true
+  short_venue: "IEEE VIS / IEEE TVCG"
+  image: "/images/papers/urbantrace-2026.png"   # optional if named <bibtex_key>.png
+  githuburl: "https://github.com/VIDA-NYU/urbanTrace"
+  videourl: "https://www.youtube.com/watch?v=..."
+  demourl: "https://..."
+  docsurl: "https://..."
+  eventurl: "https://ieeevis.org/year/2026/program/content/..."
+  eventlabel: "IEEE VIS"
+  awardurl: "https://..."
+  themes: ["urban-vis", "discovery", "harmonization"]
+```
+
+Values in `_data/paper_extras.yml` take precedence over Zotero `keywords` and `Extra` lines.
+
+### Step 4: Regenerate the Publication Files
+
+From the repository root, run:
+
+```bash
+python3 scripts/generate_publications.py
+```
+
+This updates `_publications/*.md` for both the homepage and `/publications/`. Note that `generate_publications.py` requires `pybtex` and `pyyaml` (`pip install pybtex pyyaml`).
+
+---
+
+## 4. Updating Other Sections of the Website
+
+- **Homepage Bio & News (`_pages/about.md`):**
+  - Edit `.home-bio` at the top of `_pages/about.md` to update your bio.
+  - Add new `<li class="home-news-item">...</li>` entries at the top of `<ul class="home-news-list">` to post news items inside the scrollable **News** panel.
+- **Research Themes (`_data/research_themes.yml`):**
+  - Add, rename, or edit themes (`id`, `tag`, `url`, `summary`). Any theme added here automatically appears in the homepage Research Themes grid and in the `/publications/` filter bar.
+- **Research Page (`_pages/research.md`):**
+  - Edit project descriptions and place accompanying figures in `images/research/`.
+- **Talks Page (`_pages/talks.html`):**
+  - Add new keynotes, invited talks, tutorials, or panels at the top of the corresponding `<ul class="talk-list">` section.
+- **Navigation & Sidebar (`_data/navigation.yml`, `_config.yml`):**
+  - Top navigation tabs are configured in `_data/navigation.yml`.
+  - Sidebar profile links (Google Scholar, ORCID, PubMed, GitHub, LinkedIn) are configured under `author:` in `_config.yml` (for `github` and `linkedin`, enter only the username/handle path rather than the full URL).
+
+---
+
+## 5. Previewing Locally & Publishing
+
+### Preview Locally
+
+If you use Bundler with all Jekyll gems installed:
+
+```bash
+bundle exec jekyll serve -l -H 127.0.0.1
+```
+
+Or, using Homebrew Ruby's standalone Jekyll binary directly (without needing `Gemfile.lock` plugins locally):
+
+```bash
+cat << 'EOF' > /tmp/jekyll_local.yml
+url: "http://localhost:4000"
+plugins: []
+whitelist: []
+EOF
+
+/opt/homebrew/lib/ruby/gems/4.0.0/bin/jekyll serve \
+  --source /Users/juliana/Dropbox/WebPage/GitHub/julianafreire.github.io \
+  --destination /tmp/juliana_jekyll_site_preview \
+  --config /Users/juliana/Dropbox/WebPage/GitHub/julianafreire.github.io/_config.yml,/tmp/jekyll_local.yml \
+  --host 127.0.0.1 --port 4000 --livereload
+```
+
+Open [http://localhost:4000/](http://localhost:4000/) in your browser. Edits to Markdown, HTML, data files, and Sass rebuild automatically; edits to `_config.yml` require restarting `jekyll serve`.
+
+### Publish to GitHub Pages
+
+Once your local preview looks good, commit and push to `master` (remember to run `python3 scripts/generate_publications.py` before committing if you updated `files/freire.bib` or `_data/paper_extras.yml`):
+
+```bash
+git add -A
+git commit -m "Update publications and news"
+git push origin master
+```
+
+GitHub Pages automatically builds and publishes updates to [https://julianafreire.github.io](https://julianafreire.github.io) within 1 to 2 minutes.
